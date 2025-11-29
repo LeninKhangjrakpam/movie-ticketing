@@ -1,0 +1,8 @@
+{
+  "template": "node",
+  "container": {
+    "port": 3000
+  },
+  "infiniteLoopProtection": true,
+  "hardReloadOnChange": false
+}

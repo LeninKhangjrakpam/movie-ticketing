@@ -1,0 +1,4 @@
+"@projectstorm/react-canvas-core": "^7.0.3",
+    "@projectstorm/react-diagrams": "^7.0.4",
+    "@projectstorm/react-diagrams-core": "^7.0.3",
+    "@projectstorm/react-diagrams-defaults": "^7.1.3",

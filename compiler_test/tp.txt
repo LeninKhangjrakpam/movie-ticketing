@@ -1,0 +1,4 @@
+material-ui/core material-ui/icons material-ui/styles types/classnames
+@types/d3 @types/dagre-d3 @types/jest @types/node @types/react @types/react-dom @types/react-router-dom classnames dagre-d3
+    
+react react-app-rewired react-dom react-monaco-editor react-router-dom react-scripts typeface-roboto typescript

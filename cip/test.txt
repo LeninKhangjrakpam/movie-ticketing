@@ -1,0 +1,50 @@
+_ X O 
+O X _ 
+X _ O 
+
+O X O 
+O X _ 
+X _ O 
+
+O X O 
+O X X 
+X _ O 
+
+O X O 
+O X X 
+X O O 
+
+Util:  0
+O X O 
+O X _ 
+X X O 
+
+Util:  1
+_ X O 
+O X O 
+X _ O 
+
+Util:  -1
+_ X O 
+O X _ 
+X O O 
+
+X X O 
+O X _ 
+X O O 
+
+X X O 
+O X O 
+X O O 
+
+Util:  -1
+_ X O 
+O X X 
+X O O 
+
+O X O 
+O X X 
+X O O 
+
+Util:  0
+{'player_num': 0, 'row': 0, 'col': 0}

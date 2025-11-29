@@ -1,0 +1,20 @@
+.node rect,
+.node circle,
+.node ellipse,
+.node polygon {
+  stroke: #333;
+  fill: none;
+  stroke-width: 1.5px;
+}
+
+.edgePath path {
+  stroke: #333;
+  fill: #333;
+  stroke-width: 1.5px;
+}
+
+.automata-view {
+  /*The whole elemnt can be the target for a pointer event, rather than the visible part*/
+  pointer-events: bounding-box;
+  border: 1px solid #eee;
+}
